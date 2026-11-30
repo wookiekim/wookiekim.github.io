@@ -12,5 +12,5 @@ code: "https://github.com/wookiekim/SOLACE"
 project: "https://wookiekim.github.io/SOLACE/"
 bibtex: "@inproceedings{kim2026intrinsic,\n  title={Improving Text-to-Image Generation with Intrinsic Self-Confidence Rewards},\n  author={Kim, Seungwook and Cho, Minsu},\n  booktitle={CVPR},\n  year={2026}\n}"
 selected: true
-order: 1
+order: 4
 ---

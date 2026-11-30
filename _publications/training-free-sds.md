@@ -12,5 +12,5 @@ code: "#"
 project: "#"
 bibtex: "@inproceedings{lee2025training,\n  title={Harnessing the Power of Training-Free Techniques for Text-to-3D Generation via Score Distillation Sampling},\n  author={Lee, Junhong and Kim, Seungwook and Cho, Minsu},\n  booktitle={CVPR Workshop},\n  year={2025}\n}"
 selected: false
-order: 5
+order: 8
 ---

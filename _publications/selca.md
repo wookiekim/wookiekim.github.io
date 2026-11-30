@@ -12,5 +12,5 @@ code: "#"
 project: "#"
 bibtex: "@inproceedings{kim2022selca,\n  title={SeLCA: Self-Supervised Learning of Canonical Axis},\n  author={Kim, Seungwook and Jeong, Yoonwoo and Park, Chunghyun and Park, Jaesik and Cho, Minsu},\n  booktitle={NeurIPS Workshop},\n  year={2022}\n}"
 selected: false
-order: 14
+order: 17
 ---

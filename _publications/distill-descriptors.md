@@ -12,5 +12,5 @@ code: "#"
 project: "#"
 bibtex: "@inproceedings{lee2021distill,\n  title={Learning to Distill Convolutional Features into Compact Local Descriptors},\n  author={Lee, Jongmin and Jeong, Yoonwoo and Kim, Seungwook and Min, Juhong and Cho, Minsu},\n  booktitle={WACV},\n  year={2021}\n}"
 selected: false
-order: 17
+order: 20
 ---

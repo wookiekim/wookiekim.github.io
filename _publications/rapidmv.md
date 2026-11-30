@@ -12,5 +12,5 @@ code: "#"
 project: "#"
 bibtex: "@inproceedings{kim2026rapidmv,\n  title={RapidMV: Leveraging Spatio-Angular Representations for Efficient and Consistent Text-to-Multi-View Synthesis},\n  author={Kim, Seungwook and Shi, Yichun and Li, Kejie and Cho, Minsu and Wang, Peng},\n  booktitle={WACV},\n  year={2026}\n}"
 selected: true
-order: 3
+order: 6
 ---

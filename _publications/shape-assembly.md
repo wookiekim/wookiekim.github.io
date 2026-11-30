@@ -12,5 +12,5 @@ code: "https://github.com/NahyukLEE/pmtr"
 project: "https://nahyuklee.github.io/pmtr/"
 bibtex: "@inproceedings{lee2024shape,\n  title={3D Geometric Shape Assembly via Efficient Point Cloud Matching},\n  author={Lee, Nahyuk and Min, Juhong and Lee, Junha and Kim, Seungwook and Lee, Kanghee and Park, Jaesik and Cho, Minsu},\n  booktitle={ICML},\n  year={2024}\n}"
 selected: false
-order: 6
+order: 9
 ---

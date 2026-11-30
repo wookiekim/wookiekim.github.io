@@ -12,5 +12,5 @@ code: "https://github.com/chrockey/RIST"
 project: "https://chrockey.github.io/RIST/"
 bibtex: "@inproceedings{park2024so3,\n  title={Learning SO(3)-Invariant Semantic Correspondence via Local Shape Transform},\n  author={Park, Chunghyun and Kim, Seungwook and Park, Jaesik and Cho, Minsu},\n  booktitle={CVPR},\n  year={2024}\n}"
 selected: true
-order: 9
+order: 12
 ---

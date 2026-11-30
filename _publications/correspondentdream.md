@@ -12,5 +12,5 @@ code: "https://github.com/wookiekim/CorrespondentDream"
 project: "https://wookiekim.github.io/CorrespondentDream/"
 bibtex: "@inproceedings{kim2024correspondentdream,\n  title={Enhancing 3D Fidelity of Text-to-3D using Cross-View Correspondences},\n  author={Kim, Seungwook and Li, Kejie and Deng, Xueqing and Shi, Yichun and Cho, Minsu and Wang, Peng},\n  booktitle={CVPR},\n  year={2024}\n}"
 selected: true
-order: 8
+order: 11
 ---

@@ -24,9 +24,6 @@
       {% if pub.bibtex %}
         <button class="btn btn--sm btn--bibtex" onclick="toggleBibtex(this)">BibTeX</button>
       {% endif %}
-      {% if pub.content != "" %}
-        <a href="{{ pub.url }}" class="btn btn--sm">Blog</a>
-      {% endif %}
     </div>
     {% if pub.bibtex %}
     <div class="pub-card__bibtex" style="display:none;">

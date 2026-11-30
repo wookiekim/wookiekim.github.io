@@ -12,5 +12,5 @@ code: "https://github.com/POSTECH-CVLab/DHVR"
 project: "https://cvlab.postech.ac.kr/research/DHVR/"
 bibtex: "@inproceedings{lee2021deephough,\n  title={Deep Hough Voting for Robust Global Registration},\n  author={Lee, Junha and Kim, Seungwook and Cho, Minsu and Park, Jaesik},\n  booktitle={ICCV},\n  year={2021}\n}"
 selected: false
-order: 16
+order: 19
 ---

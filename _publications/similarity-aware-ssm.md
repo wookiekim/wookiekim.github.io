@@ -12,5 +12,5 @@ code: "https://github.com/wookiekim/MambaMatcher"
 project: "#"
 bibtex: "@inproceedings{kim2025similarity,\n  title={Similarity-Aware Selective State-Space Modeling for Semantic Correspondence},\n  author={Kim, Seungwook and Cho, Minsu},\n  booktitle={ICCV},\n  year={2025}\n}"
 selected: true
-order: 4
+order: 7
 ---

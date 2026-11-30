@@ -18,6 +18,12 @@ about: |
   and 2D/3D equivariance (<a href="https://openreview.net/pdf?id=Lwp_CgpFuA0">SeLCA</a>, <a href="https://arxiv.org/abs/2306.11406">CHOIR</a>, <a href="https://arxiv.org/abs/2404.11156">RIST</a>).
 
 news:
+  - date: "2026-11"
+    text: "Gave an invited talk on \"From Diffusion Models to World Models\" at Chung-Ang University, hosted by <a href='https://bluedream1121.github.io/'>Prof. Jongmin Lee</a>."
+  - date: "2026-10"
+    text: "2 papers on synthetic data for aerial/object detection (<a href='https://arxiv.org/abs/2611.23840'>TOGBench</a>, <a href='https://arxiv.org/abs/2606.19817'>Training-Free Metrics for Synthetic Detection Data</a>) accepted to WACV 2027."
+  - date: "2026-09"
+    text: "1 paper on inference-time scaling for diffusion models (<a href='https://wookiekim.github.io/ProxySearch/'>ProxySearch</a>) accepted to NeurIPS 2026."
   - date: "2026-06"
     text: "Recognized as Outstanding Reviewer for CVPR 2026."
   - date: "2026-04"

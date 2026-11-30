@@ -12,5 +12,5 @@ code: "#"
 project: "#"
 bibtex: "@misc{kim2024multiimagedream,\n  title={Multi-view Image Prompted Multi-view Diffusion for Improved 3D Generation},\n  author={Kim, Seungwook and Shi, Yichun and Li, Kejie and Cho, Minsu and Wang, Peng},\n  year={2024},\n  eprint={2404.17419},\n  archivePrefix={arXiv}\n}"
 selected: false
-order: 7
+order: 10
 ---

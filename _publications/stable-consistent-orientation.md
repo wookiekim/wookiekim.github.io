@@ -12,5 +12,5 @@ code: "#"
 project: "#"
 bibtex: "@inproceedings{kim2023stable,\n  title={Stable and Consistent Prediction of 3D Characteristic Orientation via Invariant Residual Learning},\n  author={Kim, Seungwook and Park, Chunghyun and Jeong, Yoonwoo and Park, Jaesik and Cho, Minsu},\n  booktitle={ICML},\n  year={2023}\n}"
 selected: true
-order: 11
+order: 14
 ---
