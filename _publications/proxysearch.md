@@ -8,7 +8,7 @@ year: 2026
 thumbnail: ""
 arxiv: ""
 pdf: ""
-code: "#"
+code: "https://github.com/wookiekim/ProxySearch"
 project: "https://wookiekim.github.io/ProxySearch/"
 bibtex: "@inproceedings{kim2026proxysearch,\n  title={ProxySearch: Decoupled Inference-Time Scaling for Diffusion Models via Asymmetric Noise-Rank Transfer},\n  author={Kim, Seungwook and Lee, Jongmin},\n  booktitle={NeurIPS},\n  year={2026}\n}"
 selected: true

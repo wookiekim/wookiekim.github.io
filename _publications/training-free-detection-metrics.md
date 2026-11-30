@@ -11,6 +11,6 @@ pdf: ""
 code: ""
 project: ""
 bibtex: "@inproceedings{nam2027trainingfree,\n  title={Training-Free Metrics for Synthetic Object Detection Data: A Proxy for Detector Performance},\n  author={Nam, Myeongseok and Yeo, Donghun and Kim, Seungwook},\n  booktitle={WACV},\n  year={2027}\n}"
-selected: false
+selected: true
 order: 3
 ---

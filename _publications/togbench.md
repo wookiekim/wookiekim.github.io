@@ -11,6 +11,6 @@ pdf: ""
 code: ""
 project: ""
 bibtex: "@inproceedings{jeong2027togbench,\n  title={TOGBench: Benchmarking and Improving Tiny-Object Generation Fidelity in Aerial Imagery},\n  author={Jeong, Chanhwi and You, Dongmin and Kim, Seungwook},\n  booktitle={WACV},\n  year={2027}\n}"
-selected: false
+selected: true
 order: 2
 ---
